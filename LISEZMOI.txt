@@ -1,0 +1,20 @@
+PROJET : DETECTION DES URLs DE PHISHING
+
+Fichiers
+- nettoyage_phishing.py : nettoyage du dataset (lit PhiUSIIL_Phishing_URL_Dataset.csv, produit PhiUSIIL_clean.csv)
+- features.py           : extraction des 12 caracteristiques du nom d'hote
+- entrainement.py       : entrainement et comparaison des 4 modeles, sauvegarde de modele.joblib
+- explication.py        : rapport d'analyse (pourquoi une URL est legitime ou phishing)
+- lot.py                : analyse d'un fichier contenant plusieurs URLs
+- app.py                : application Tkinter (a lancer)
+- modele.joblib         : modele Random Forest entraine (+ valeurs typiques)
+- PhiUSIIL_clean.csv    : dataset nettoye
+- resultats_modeles.csv : resultats des 4 modeles (validation)
+- exemple_urls.txt      : exemple de fichier pour l'analyse par lot
+
+Utilisation (dans le terminal, dans ce dossier)
+    pip install pandas scikit-learn joblib
+    python app.py                 (lancer l'application)
+    python entrainement.py        (optionnel : reentrainer le modele)
+
+Analyse par lot : fichier .txt (une URL par ligne) ou .csv (colonne "URL").
